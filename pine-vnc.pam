@@ -1,0 +1,4 @@
+#%PAM-1.0
+# Authentication and account policy for a single account sharing a live desktop.
+@include common-auth
+@include common-account

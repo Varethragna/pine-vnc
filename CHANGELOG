@@ -1,0 +1,8 @@
+pine-vnc (1.0.0) local; urgency=medium
+
+  * First local build with two independent GTK desktop applications.
+  * Add RA2-256 and RA2 account login, key pinning and local scaling.
+  * Add manual sharing of an existing desktop with PAM and an account allowlist.
+  * Incorporate TigerVNC 1.16.2 with local patches listed in tweak.py.
+
+ -- Pine VNC local build <build@pine-vnc.invalid>  Mon, 21 Dec 2026 00:00:00 +0000

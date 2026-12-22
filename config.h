@@ -1,0 +1,5 @@
+#define PACKAGE_NAME "TigerVNC"
+#define PACKAGE_VERSION "1.16.2"
+#define CMAKE_INSTALL_FULL_LIBEXECDIR "/usr/lib"
+#define CMAKE_INSTALL_FULL_DATADIR "/usr/share"
+#define CMAKE_INSTALL_FULL_LOCALEDIR "/usr/share/locale"
