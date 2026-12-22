@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+body{margin:0;color:#103438;background:#fafbf6;font:17px/1.6 system-ui,sans-serif}
+a{color:#08685a;font-weight:600;text-underline-offset:4px}
+a:hover{text-decoration:underline;color:#07806b}
+nav,section{width:min(1140px,90%);margin:auto}
+nav,.hero,.features,.actions,article,.brand,.scene{display:flex;align-items:center;gap:32px}
+nav{height:82px;font-size:15px}
+nav a,.actions a,.btn{text-decoration:none}
+.brand,nav b{margin-right:auto;gap:10px;font-size:23px;letter-spacing:-1px;color:#103438;font-weight:750}
+header,details{border-bottom:1px solid #d6dfd8}
+.hero{padding:60px 0 70px;justify-content:space-between}
+.hero>div{flex:1}
+small{font: bold 13px monospace;letter-spacing:1.6px;text-transform:uppercase;color:#07715e}
+h1,h2,h3{letter-spacing:-.05em;line-height:1.07;margin:20px 0}
+h1{font-size:clamp(54px,6.6vw,92px)}
+span{display:block;color:#147763;font-size:.68em;margin-top:12px}
+p{max-width:730px;color:#426061}
+.hero p{max-width:465px;font-size:19px;margin:26px 0 32px}
+.btn{display:inline-block;color:white;background:#096957;padding:14px 21px;border-radius:9px;font-size:16px}
+.btn:hover{color:white;background:#104640;text-decoration:none}
+figure{margin:0;width:48%;position:relative}
+.scene{height:530px;background:#a4d5c9 url(forest.svg) center/cover;border-radius:26px;justify-content:center;padding-bottom:50px}
+#shot{max-width:78%;max-height:80%;border-radius:10px;box-shadow:0 16px 42px #05272870}
+figcaption{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:#123538;border:1px solid #ffffff50;padding:4px;border-radius:30px;white-space:nowrap}
+button{color:white;background:none;border:0;font:600 14px system-ui;padding:8px 20px;cursor:pointer;border-radius:25px}
+[aria-pressed=true]{background:#aff2ce;color:#103438}
+.band,footer{background:#102f32;color:#c7dad5}
+.features{align-items:flex-start;gap:6%;padding:55px 0;font-size:16px}
+.features div{flex:1}
+.features small{color:#80e7be}
+h3{font-size:25px;margin:15px 0 10px}
+.features h3,footer a{color:white}
+#install,#faq{max-width:900px;padding:76px 0}
+h2{font-size:clamp(34px,4vw,47px)}
+pre{background:#e5efe9;padding:18px;border-radius:9px;font-size:15px;overflow:auto}
+article{justify-content:space-between;margin-top:35px}
+#faq{border-top:1px solid #cddcd6}
+summary{font-size:19px;cursor:pointer;font-weight:600;padding:20px 0}
+details p{margin-top:0}
+@media(max-width:950px){
+.hero,.features{flex-direction:column}
+figure{width:100%;max-width:560px}
+.hero>div{width:min(560px,100%)}
+.features{gap:30px}
+.scene{height:min(115vw,520px)}
+}
+@media(max-width:650px){
+nav{gap:14px;font-size:13px;height:68px}
+.brand,nav b{font-size:17px;gap:5px}
+.brand img{width:28px;height:28px}
+article{align-items:start;flex-direction:column;gap:14px}
+.actions{gap:16px;font-size:14px;flex-wrap:wrap}
+.btn{font-size:14px;padding:13px}
+.hero,#install,#faq{padding:38px 0}
+.hero p{font-size:17px}
+pre{font-size:13px}
+}

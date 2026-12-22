@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pine VNC – Open-source VNC Viewer and Server for Linux</title>
+<meta name="description" content="Download Pine VNC for Debian 13 amd64. Connect to a Linux desktop over a local network, fit the screen to your window and verify server fingerprints.">
+<link rel="canonical" href="https://varethragna.github.io/pine-vnc/">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Pine VNC – Remote desktop for Linux">
+<meta property="og:description" content="A lightweight GTK 3 viewer and desktop sharing server. Download separate Debian packages and follow the setup guide.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://varethragna.github.io/pine-vnc/">
+<meta property="og:image" content="https://varethragna.github.io/pine-vnc/viewer.png">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="max-image-preview:large">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pine VNC","url":"https://varethragna.github.io/pine-vnc/","softwareVersion":"1.0.0","operatingSystem":"Linux (Debian 13 amd64)","applicationCategory":"UtilitiesApplication","license":"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"screenshot":"https://varethragna.github.io/pine-vnc/viewer.png","downloadUrl":"https://github.com/Varethragna/pine-vnc/releases/tag/v1.0.0"}
+</script></head>
+<body>
+<header><nav><a class="brand" href="./"><img src="icon.svg" width="38" height="38" alt="">Pine VNC</a>
+<a href="#install">Install</a><a href="#faq">FAQ</a><a href="https://github.com/Varethragna/pine-vnc">GitHub</a></nav></header>
+<main>
+<section class="hero"><div>
+<small>Linux &nbsp; / &nbsp; v1.0.0 preview</small>
+<h1>Pine VNC<span>Remote desktop<br>for Linux.</span></h1>
+<p>Control a larger desktop from a smaller screen. Pine VNC fits the remote display to your window while keeping its original resolution.</p>
+<div class="actions"><a class="btn" href="#install">Download for Debian ↓</a><a href="https://github.com/Varethragna/pine-vnc/blob/main/docs/GUIDE.md">Setup guide</a></div>
+</div>
+<figure><div class="scene"><img id="shot" src="viewer.png" alt="Pine VNC Viewer connection settings with encrypted account login"></div>
+<figcaption><button aria-pressed="true">Viewer</button><button aria-pressed="false">Server</button></figcaption></figure></section>
+<div class="band"><section class="features">
+<div><small>01 / Display</small><h3>Fit or full size</h3>Switch between Fit and 1:1, or press F11 for fullscreen. Pointer clicks follow the scaled desktop.</div>
+<div><small>02 / Connection</small><h3>Direct over LAN</h3>Connect using the host address on your local network. You won’t need a Pine account or cloud relay.</div>
+<div><small>03 / Access</small><h3>Share on demand</h3>Allow one account, choose the listening address and stop sharing by closing the server.</div>
+</section></div>
+<section id="install"><small>Downloads / amd64</small><h2>Install Pine VNC on Debian 13</h2>
+<p>Choose the package for each computer. Save it alongside <a href="https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/SHA256SUMS">SHA256SUMS</a>. In your download folder, run the command below and check that each package reports <b>OK</b> before installing.</p>
+<pre>sha256sum --check --ignore-missing SHA256SUMS</pre>
+<article><div><h3>VNC Viewer</h3>For the computer you connect from.</div><a class="btn" href="https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/pine-vnc-viewer_1.0.0_amd64.deb">Download viewer .deb ↓</a></article>
+<pre>sudo apt install ./pine-vnc-viewer_1.0.0_amd64.deb
+pine-vnc-viewer</pre>
+<article><div><h3>VNC Server</h3>For the Linux desktop you want to share.</div><a class="btn" href="https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/pine-vnc-server_1.0.0_amd64.deb">Download server .deb ↓</a></article>
+<pre>sudo apt install ./pine-vnc-server_1.0.0_amd64.deb
+pine-vnc-server</pre>
+<p>Start on a trusted network. On the server, choose an allowed account and the local network address. Start sharing, then enter that address and port in the viewer. Compare fingerprints with the desktop owner before signing in.</p>
+<a href="https://github.com/Varethragna/pine-vnc/blob/main/docs/GUIDE.md">Read the full connection guide</a></section>
+<section id="faq"><small>Compatibility &amp; security</small><h2>Common questions</h2>
+<details><summary>Does Pine VNC support Wayland and X11?</summary><p>X11 was tested on virtual displays under Debian 13. The Wayland backend builds, but live desktop behavior still needs testing. See the <a href="https://github.com/Varethragna/pine-vnc/blob/main/docs/TESTS.md">test results</a>.</p></details>
+<details><summary>Are VNC connections encrypted?</summary><p>RA2 and RA2-256 encrypt native sessions. Classic VNC password mode leaves desktop traffic unencrypted. Use a dedicated password for that mode and keep the server off the public internet. Read the <a href="https://github.com/Varethragna/pine-vnc/blob/main/SECURITY.md">security guidance</a>.</p></details>
+<details><summary>Can I use Pine VNC on Kali Linux?</summary><p>The preview targets Debian 13 amd64. Kali compatibility is unverified. If you try it, please <a href="https://github.com/Varethragna/pine-vnc/issues/new?template=compatibility.md">share a compatibility report</a> without credentials or network details.</p></details>
+<details><summary>Is Pine VNC free and open source?</summary><p>Yes. Pine uses TigerVNC components and distributes its code under GPL-2.0-or-later. You can <a href="https://github.com/Varethragna/pine-vnc/blob/main/BUILD.md">build both packages from source</a>.</p></details>
+</section></main>
+<footer><nav><b>Pine VNC</b><a href="https://github.com/Varethragna/pine-vnc/releases/tag/v1.0.0">Release notes</a><a href="https://github.com/Varethragna/pine-vnc">Source</a></nav></footer>
+<script>
+const buttons=document.querySelectorAll('button'), shot=document.querySelector('#shot');
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+ shot.src=i?'server.png':'viewer.png';
+ shot.alt=i?'Pine VNC Server desktop sharing settings':'Pine VNC Viewer encrypted login settings';
+});
+</script></body></html>
