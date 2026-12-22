@@ -1,10 +1,10 @@
-# Pine VNC · Linux remote desktop
+# Pine VNC · VNC viewer and server for Linux
 
-Connect to a larger desktop without changing its resolution. Pine VNC pairs a lightweight GTK 3 viewer with an optional server for sharing an existing Linux session over a local network. No cloud account is required.
+Connect to a larger desktop without changing its resolution. Pine VNC pairs a lightweight GTK 3 VNC viewer with an optional server for sharing an existing Linux session over a local network. No cloud account is required.
 
 **1.0.0 preview · Debian 13 amd64 · GPL-2.0-or-later**
 
-[Download viewer (.deb)](https://github.com/Varethragna/pine-vnc/releases/download/v1.0.0/pine-vnc-viewer_1.0.0_amd64.deb) · [Download server (.deb)](https://github.com/Varethragna/pine-vnc/releases/download/v1.0.0/pine-vnc-server_1.0.0_amd64.deb) · [SHA-256 checksums](https://github.com/Varethragna/pine-vnc/releases/download/v1.0.0/SHA256SUMS)
+[Download viewer (.deb)](https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/pine-vnc-viewer_1.0.0_amd64.deb) · [Download server (.deb)](https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/pine-vnc-server_1.0.0_amd64.deb) · [SHA-256 checksums](https://raw.githubusercontent.com/Varethragna/pine-vnc/v1.0.0/downloads/1.0.0/SHA256SUMS)
 
 [Installation and account setup](docs/GUIDE.md) · [Build from source](BUILD.md) · [Test results](docs/TESTS.md) · [Security](SECURITY.md)
 
